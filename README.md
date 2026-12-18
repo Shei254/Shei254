@@ -19,7 +19,6 @@ Most of it is private client code. I'm happy to walk through the code, architect
 
 ### Public projects
 
-- [**mit-6.5840-distributed-systems**](https://github.com/Shei254/mit-6.5840-distributed-systems): Raft consensus with snapshots, a linearizable key-value server and MapReduce, in Go.
 - [**laravel-aws-marketplace**](https://github.com/Shei254/laravel-aws-marketplace): a Laravel package for AWS Marketplace SaaS fulfillment (customer resolution and entitlements).
 - [**c-networking-toolkit**](https://github.com/Shei254/c-networking-toolkit): an HTTPS web scraper, HTTP client and DNS tools written from scratch in C.
 - [**asio-load-balancer**](https://github.com/Shei254/asio-load-balancer): a round-robin HTTP load balancer in C++17 on Boost.Asio.
