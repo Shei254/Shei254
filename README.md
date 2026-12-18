@@ -32,7 +32,3 @@ Most of it is private client code. I'm happy to walk through the code, architect
 **Security:** Keycloak (OIDC, PKCE, SPIs), OpenFGA, multi-tenancy and row-level security
 **Infrastructure:** Docker, Kubernetes (K3s), Helmfile, Oracle Cloud, AWS, GitHub Actions
 **Testing:** JUnit 5, Testcontainers, Vitest, Playwright
-
-### How I work
-
-Decisions written down as ADRs, a shared domain glossary, tests at every layer, and CI on every change.
